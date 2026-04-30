@@ -12,6 +12,89 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .installment-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      padding: 9px 13px;
+      border-radius: 999px;
+      background: rgba(34, 211, 238, 0.1);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      color: #67e8f9;
+      font-size: 13px;
+      font-weight: 900;
+      box-shadow: 0 0 28px rgba(34, 211, 238, 0.12);
+    }
+
+    .installment-note {
+      display: block;
+      margin-top: 10px;
+      margin-bottom: 18px;
+      color: #94a3b8;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 58px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #ffffff;
+      font-weight: 900;
+      text-decoration: none;
+      box-shadow: 0 18px 45px rgba(34, 197, 94, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      transition: 0.25s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 22px 60px rgba(34, 197, 94, 0.5);
+    }
+
+    .whatsapp-icon {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      font-size: 22px;
+    }
+
+    .whatsapp-text {
+      font-size: 15px;
+    }
+
+    @media (max-width: 520px) {
+      .whatsapp-float {
+        right: 16px;
+        bottom: 16px;
+        min-height: 54px;
+        padding: 0 14px;
+      }
+
+      .whatsapp-text {
+        display: none;
+      }
+
+      .whatsapp-icon {
+        width: 38px;
+        height: 38px;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -250,15 +333,23 @@
 
         <div class="pricing-grid">
           <div class="price-card">
+            <div class="installment-badge">💳 Pague em parcelas de menos de R$6*</div>
+
             <h3>Start</h3>
             <p class="price">R$49,90</p>
             <span class="price-desc">Ideal para testar</span>
+
+            <small class="installment-note">
+              *Valor das parcelas pode variar conforme as condições do checkout.
+            </small>
+
             <ul>
               <li>1 imagem com IA</li>
               <li>1 criativo para Instagram</li>
               <li>Ajuste simples de texto</li>
               <li>Entrega em até 48h úteis</li>
             </ul>
+
             <a href="https://pay.cakto.com.br/39dxgzz_868959" class="btn btn-secondary" target="_blank" rel="noopener">Escolher Start</a>
           </div>
 
@@ -267,6 +358,7 @@
             <h3>Pro</h3>
             <p class="price">R$97/mês</p>
             <span class="price-desc">Para vender todo mês</span>
+
             <ul>
               <li>4 imagens com IA por mês</li>
               <li>2 vídeos curtos</li>
@@ -274,13 +366,15 @@
               <li>Suporte pelo WhatsApp</li>
               <li>Conteúdo pronto para postar</li>
             </ul>
-            <a href="#checkout-pro" class="btn btn-primary">Escolher Pro</a>
+
+            <a href="https://wa.me/5511961436814?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20plano%20Vyzmora%20Pro%20de%20R%2497%2Fm%C3%AAs.%20Pode%20me%20explicar%20como%20funciona%3F" class="btn btn-primary" target="_blank" rel="noopener">Escolher Pro</a>
           </div>
 
           <div class="price-card">
             <h3>Business</h3>
             <p class="price">R$197/mês</p>
             <span class="price-desc">Presença mais forte</span>
+
             <ul>
               <li>8 imagens com IA por mês</li>
               <li>4 vídeos curtos</li>
@@ -288,7 +382,8 @@
               <li>Criativos para tráfego pago</li>
               <li>Suporte prioritário</li>
             </ul>
-            <a href="#checkout-business" class="btn btn-secondary">Escolher Business</a>
+
+            <a href="https://wa.me/5511961436814?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20plano%20Vyzmora%20Business%20de%20R%24197%2Fm%C3%AAs.%20Pode%20me%20explicar%20como%20funciona%3F" class="btn btn-secondary" target="_blank" rel="noopener">Escolher Business</a>
           </div>
         </div>
       </div>
@@ -450,12 +545,12 @@
 
           <div class="faq-item">
             <button>Como funciona o pagamento?</button>
-            <p>O pagamento pode ser feito pelo checkout seguro da Cakto. O plano Start já está disponível para compra.</p>
+            <p>O pagamento do plano Start pode ser feito pelo checkout seguro da Cakto. Os planos Pro e Business são atendidos pelo WhatsApp para combinar os detalhes.</p>
           </div>
 
           <div class="faq-item">
             <button>Tem plano mensal?</button>
-            <p>Sim. Existem planos mensais para empresas que querem receber conteúdos todos os meses. Os links dos planos Pro e Business serão adicionados em breve.</p>
+            <p>Sim. Existem planos mensais para empresas que querem receber conteúdos todos os meses. Para Pro e Business, fale pelo WhatsApp para alinhar a melhor entrega.</p>
           </div>
         </div>
       </div>
@@ -483,6 +578,17 @@
 
     <p class="copy">© <span id="year"></span> Vyzmora. Todos os direitos reservados.</p>
   </footer>
+
+  <a 
+    href="https://wa.me/5511961436814?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Vyzmora%20e%20quero%20saber%20mais%20sobre%20imagens%2C%20v%C3%ADdeos%20e%20sites%20com%20IA." 
+    class="whatsapp-float" 
+    target="_blank" 
+    rel="noopener"
+    aria-label="Chamar no WhatsApp"
+  >
+    <span class="whatsapp-icon">✆</span>
+    <span class="whatsapp-text">WhatsApp</span>
+  </a>
 
   <script src="script.js"></script>
 </body>
