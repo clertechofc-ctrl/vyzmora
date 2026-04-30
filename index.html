@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Vyzmora — Damos vida à imagem da sua marca</title>
+  <meta name="description" content="A Vyzmora cria imagens, vídeos, sites e anúncios com IA para sua empresa vender mais no Instagram, WhatsApp e tráfego pago." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+  <div class="bg-glow glow-3"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        Vyzmora
+      </a>
+
+      <nav class="nav-links">
+        <a href="#preview">Prévia IA</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="#pedido" class="btn btn-primary btn-sm desktop-cta">Começar agora</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#preview">Prévia IA</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#planos">Planos</a>
+      <a href="#faq">FAQ</a>
+      <a href="#pedido" class="btn btn-primary">Começar agora</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse"></span>
+            Estúdio de IA para empresas
+          </div>
+
+          <h1 class="hero-title">
+            Dê vida aos seus produtos, serviços e anúncios com IA
+          </h1>
+
+          <p class="hero-text">
+            A Vyzmora cria imagens, vídeos e páginas profissionais com inteligência artificial para sua marca vender mais no Instagram, WhatsApp e anúncios.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#preview" class="btn btn-primary">Testar prévia IA</a>
+            <a href="#planos" class="btn btn-secondary">Ver planos</a>
+          </div>
+
+          <div class="hero-tags">
+            <span>Imagens com IA</span>
+            <span>Vídeos curtos</span>
+            <span>Sites</span>
+            <span>Anúncios</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="mock-window">
+            <div class="mock-top">
+              <span></span><span></span><span></span>
+            </div>
+
+            <div class="product-preview">
+              <div class="product-orb"></div>
+              <p>Produto ganhando vida</p>
+              <strong>Antes simples. Depois profissional.</strong>
+            </div>
+
+            <div class="metric-grid">
+              <div>
+                <span>Visual</span>
+                <strong>Premium</strong>
+              </div>
+              <div>
+                <span>Entrega</span>
+                <strong>Rápida</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ai-preview" id="preview">
+      <div class="container preview-grid">
+        <div class="preview-text">
+          <span class="eyebrow">Prévia com IA</span>
+          <h2>Veja sua imagem ganhando vida</h2>
+          <p>
+            Envie uma imagem de produto, serviço ou marca e veja uma prévia visual de como ela poderia se transformar em um conteúdo animado para anúncio.
+          </p>
+
+          <label class="upload-box">
+            <input type="file" id="imageUpload" accept="image/*">
+            <span>📤 Escolher imagem</span>
+            <small>PNG, JPG ou WEBP</small>
+          </label>
+
+          <p class="preview-note">
+            Esta é uma prévia visual. A criação final é feita pela Vyzmora com IA e entregue pronta para postar ou anunciar.
+          </p>
+        </div>
+
+        <div class="preview-demo">
+          <div class="preview-card before">
+            <span>Imagem original</span>
+            <div class="image-placeholder" id="beforePreview">
+              <p>Sua imagem aparecerá aqui</p>
+            </div>
+          </div>
+
+          <div class="preview-card after">
+            <span>Prévia animada</span>
+            <div class="video-preview" id="afterPreview">
+              <div class="video-glow"></div>
+              <div class="play-button">▶</div>
+              <p>Envie uma imagem para ver a prévia</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pain">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">O problema</span>
+          <h2>Sua empresa pode estar perdendo vendas por parecer simples demais na internet</h2>
+          <p>Fotos comuns, posts amadores e anúncios sem impacto fazem o cliente passar direto. Hoje, quem parece mais profissional chama mais atenção.</p>
+        </div>
+
+        <div class="pain-grid">
+          <div class="card">Fotos simples não valorizam seu produto.</div>
+          <div class="card">Posts comuns passam pouca confiança.</div>
+          <div class="card">Anúncios ruins desperdiçam dinheiro.</div>
+          <div class="card">Sem site, o cliente pode não levar sua marca a sério.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Solução</span>
+          <h2>A Vyzmora transforma ideias simples em conteúdos profissionais</h2>
+          <p>Você envia a ideia. Nós criamos o visual com IA e entregamos pronto para postar, anunciar ou vender.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="icon">✨</div>
+            <h3>Produto ganhando vida</h3>
+            <p>Transformamos fotos simples de produtos em imagens e vídeos com aparência profissional.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">🎬</div>
+            <h3>Vídeos com IA</h3>
+            <p>Criamos vídeos curtos para Reels, Stories, WhatsApp e anúncios.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">🌐</div>
+            <h3>Sites e landing pages</h3>
+            <p>Criamos páginas modernas para apresentar sua empresa e gerar contatos.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">🚀</div>
+            <h3>Criativos para anúncios</h3>
+            <p>Artes e vídeos pensados para chamar atenção e gerar cliques.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="como-funciona">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Como funciona</span>
+          <h2>Você não precisa entender de IA</h2>
+          <p>A Vyzmora faz a parte criativa e técnica para você.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <span>1</span>
+            <h3>Você envia sua ideia</h3>
+            <p>Envie foto, descrição, produto, serviço ou o que deseja criar.</p>
+          </div>
+
+          <div class="step">
+            <span>2</span>
+            <h3>A Vyzmora cria com IA</h3>
+            <p>Criamos imagens, vídeos, criativos ou páginas com aparência profissional.</p>
+          </div>
+
+          <div class="step">
+            <span>3</span>
+            <h3>Você recebe pronto</h3>
+            <p>O conteúdo chega pronto para postar, divulgar ou anunciar.</p>
+          </div>
+
+          <div class="step">
+            <span>4</span>
+            <h3>Pode contratar mensal</h3>
+            <p>Receba conteúdos todos os meses para manter sua marca ativa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="planos">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Planos</span>
+          <h2>Escolha como quer começar</h2>
+          <p>Planos simples para testar, vender e deixar sua empresa mais profissional.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <h3>Start</h3>
+            <p class="price">R$49,90</p>
+            <span class="price-desc">Ideal para testar</span>
+            <ul>
+              <li>1 imagem com IA</li>
+              <li>1 criativo para Instagram</li>
+              <li>Ajuste simples de texto</li>
+              <li>Entrega em até 48h</li>
+            </ul>
+            <a href="#checkout-start" class="btn btn-secondary">Escolher Start</a>
+          </div>
+
+          <div class="price-card featured">
+            <div class="popular">Mais recomendado</div>
+            <h3>Pro</h3>
+            <p class="price">R$97/mês</p>
+            <span class="price-desc">Para vender todo mês</span>
+            <ul>
+              <li>4 imagens com IA por mês</li>
+              <li>2 vídeos curtos</li>
+              <li>2 criativos para anúncios</li>
+              <li>Suporte pelo WhatsApp</li>
+              <li>Conteúdo pronto para postar</li>
+            </ul>
+            <a href="#checkout-pro" class="btn btn-primary">Escolher Pro</a>
+          </div>
+
+          <div class="price-card">
+            <h3>Business</h3>
+            <p class="price">R$197/mês</p>
+            <span class="price-desc">Presença mais forte</span>
+            <ul>
+              <li>8 imagens com IA por mês</li>
+              <li>4 vídeos curtos</li>
+              <li>1 landing page simples</li>
+              <li>Criativos para tráfego pago</li>
+              <li>Suporte prioritário</li>
+            </ul>
+            <a href="#checkout-business" class="btn btn-secondary">Escolher Business</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section examples" id="exemplos">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Exemplos</span>
+          <h2>Ideias do que a Vyzmora pode criar</h2>
+          <p>Conteúdos para vários tipos de negócio.</p>
+        </div>
+
+        <div class="examples-grid">
+          <div class="example-card">
+            <span>Cosméticos</span>
+            <h3>Produto ganhando vida</h3>
+            <p>Imagem premium para destacar um produto no Instagram.</p>
+          </div>
+
+          <div class="example-card">
+            <span>Hamburgueria</span>
+            <h3>Vídeo de promoção</h3>
+            <p>Vídeo chamativo para divulgar combo, delivery ou oferta.</p>
+          </div>
+
+          <div class="example-card">
+            <span>Estética</span>
+            <h3>Criativo realista</h3>
+            <p>Imagem profissional para divulgar procedimento ou pacote.</p>
+          </div>
+
+          <div class="example-card">
+            <span>Loja de roupas</span>
+            <h3>Campanha visual</h3>
+            <p>Criativo moderno para coleção, promoção ou lançamento.</p>
+          </div>
+
+          <div class="example-card">
+            <span>Prestador de serviço</span>
+            <h3>Landing page</h3>
+            <p>Uma página com serviços, provas, contato e botão de WhatsApp.</p>
+          </div>
+
+          <div class="example-card">
+            <span>Negócio local</span>
+            <h3>Anúncio pronto</h3>
+            <p>Conteúdo visual para Facebook, Instagram e WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section order" id="pedido">
+      <div class="container order-grid">
+        <div>
+          <span class="eyebrow">Faça seu pedido</span>
+          <h2>Explique sua ideia e receba uma análise pelo WhatsApp</h2>
+          <p>Preencha as informações e vamos abrir uma mensagem pronta no WhatsApp da Vyzmora.</p>
+
+          <div class="trust-list">
+            <p>✅ Atendimento humano</p>
+            <p>✅ Conteúdo personalizado</p>
+            <p>✅ Entrega pronta para redes sociais</p>
+            <p>✅ Ideal para anúncios</p>
+          </div>
+        </div>
+
+        <form class="order-form" id="orderForm">
+          <label>
+            Nome
+            <input type="text" id="nome" placeholder="Seu nome" required>
+          </label>
+
+          <label>
+            WhatsApp
+            <input type="tel" id="whatsapp" placeholder="Seu WhatsApp" required>
+          </label>
+
+          <label>
+            Nome da empresa
+            <input type="text" id="empresa" placeholder="Nome da sua empresa" required>
+          </label>
+
+          <label>
+            Segmento
+            <input type="text" id="segmento" placeholder="Ex: estética, loja, restaurante..." required>
+          </label>
+
+          <label>
+            O que deseja criar?
+            <select id="servico" required>
+              <option value="">Selecione uma opção</option>
+              <option>Imagem com IA</option>
+              <option>Vídeo com IA</option>
+              <option>Site/Landing page</option>
+              <option>Criativo para anúncio</option>
+              <option>Pacote mensal</option>
+            </select>
+          </label>
+
+          <label>
+            Explique sua ideia
+            <textarea id="descricao" rows="4" placeholder="Conte o que você quer criar..." required></textarea>
+          </label>
+
+          <label>
+            Você já tem fotos do produto/serviço?
+            <select id="fotos" required>
+              <option value="">Selecione</option>
+              <option>Sim</option>
+              <option>Não</option>
+              <option>Ainda vou enviar</option>
+            </select>
+          </label>
+
+          <button type="submit" class="btn btn-primary full">Enviar pedido para análise</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section trust">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Confiança</span>
+          <h2>Conteúdo visual com IA para empresas que querem vender mais</h2>
+          <p>Transforme uma foto simples em um anúncio que chama atenção. Seu produto pode parecer mais caro, mais profissional e mais desejado.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">FAQ</span>
+          <h2>Perguntas frequentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button>A Vyzmora é uma plataforma automática?</button>
+            <p>Neste início, a criação é feita de forma personalizada pela equipe Vyzmora usando IA, para garantir mais qualidade.</p>
+          </div>
+
+          <div class="faq-item">
+            <button>Preciso saber usar IA?</button>
+            <p>Não. Você só envia sua ideia, foto ou descrição. A Vyzmora faz a criação para você.</p>
+          </div>
+
+          <div class="faq-item">
+            <button>Posso usar o conteúdo em anúncios?</button>
+            <p>Sim. Os criativos são feitos para Instagram, WhatsApp, Facebook e tráfego pago.</p>
+          </div>
+
+          <div class="faq-item">
+            <button>Vocês criam site também?</button>
+            <p>Sim. Criamos páginas e landing pages para apresentar seu negócio e gerar contatos.</p>
+          </div>
+
+          <div class="faq-item">
+            <button>Como funciona o pagamento?</button>
+            <p>O pagamento pode ser feito pelo checkout seguro da Cakto. Os links dos planos serão adicionados nos botões.</p>
+          </div>
+
+          <div class="faq-item">
+            <button>Tem plano mensal?</button>
+            <p>Sim. Existem planos mensais para empresas que querem receber conteúdos todos os meses.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#" class="logo">
+          <span class="logo-dot"></span>
+          Vyzmora
+        </a>
+        <p>Damos vida à imagem da sua marca.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="https://wa.me/5511961436814" target="_blank">WhatsApp</a>
+        <a href="#">Termos</a>
+        <a href="#">Privacidade</a>
+      </div>
+    </div>
+
+    <p class="copy">© <span id="year"></span> Vyzmora. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
